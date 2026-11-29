@@ -1,7 +1,5 @@
 # thumb-queue
 
-_Built with AI assistance._
-
 A worker that reads image files off a Redis queue and writes thumbnails. It is
 a BullMQ queue, a worker built on sharp, and a command line to feed and watch
 it. The interesting part is what happens when things go wrong: a job fails, the
